@@ -1,0 +1,7 @@
+{
+  "name": "muscle-gain",
+  "description": "An elite AI-powered muscle-gain coach and nutritionist that adapts to your biology and performance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
